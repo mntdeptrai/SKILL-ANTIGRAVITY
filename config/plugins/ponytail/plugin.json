@@ -1,0 +1,12 @@
+{
+  "name": "ponytail",
+  "displayName": "Ponytail",
+  "version": "1.0.0",
+  "description": "Lazy senior dev mode. Forces the simplest solution that works: YAGNI, stdlib first, one line over fifty, small diffs.",
+  "author": {
+    "name": "Dietrich Gebert"
+  },
+  "homepage": "https://github.com/DietrichGebert/ponytail",
+  "repository": "https://github.com/DietrichGebert/ponytail",
+  "license": "MIT"
+}

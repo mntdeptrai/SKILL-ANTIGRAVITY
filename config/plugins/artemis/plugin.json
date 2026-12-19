@@ -1,0 +1,13 @@
+{
+  "name": "artemis",
+  "displayName": "ARTEMIS",
+  "version": "1.0.0",
+  "description": "Autonomous AI Assistant for Android Device Automation, Mobile Testing, and Diagnostics by Google.",
+  "author": {
+    "name": "Google",
+    "url": "https://github.com/google/artemis"
+  },
+  "homepage": "https://github.com/google/artemis",
+  "repository": "https://github.com/google/artemis",
+  "license": "Apache-2.0"
+}

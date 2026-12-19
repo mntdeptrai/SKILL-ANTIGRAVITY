@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "artemis": {
+      "command": "C:\\Users\\MNT\\artemis\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "mcp_server"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONPATH": "C:\\Users\\MNT\\artemis",
+        "ARTEMIS_DESKTOP_NOTIFY": "true"
+      },
+      "cwd": "C:\\Users\\MNT\\artemis",
+      "disabledTools": []
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "shadcn-lint",
+  "displayName": "shadcn/lint",
+  "version": "0.2.3",
+  "description": "Agent-first design system linter for Tailwind CSS and shadcn/ui. Enforces design tokens, component contracts, and prevents arbitrary styling overrides.",
+  "author": {
+    "name": "shadcn",
+    "url": "https://github.com/shadcn-ui"
+  },
+  "homepage": "https://github.com/shadcn-ui/lint",
+  "repository": "https://github.com/shadcn-ui/lint",
+  "license": "MIT"
+}

@@ -1,0 +1,27 @@
+# Claude SEO - Python Dependencies
+# Bounded version pinning with security-conscious minimums
+# Last updated: November 10, 2026 (urllib3 2.8.0 security floor, Dependabot floor bumps)
+
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+lxml>=5.0.0
+lxml_html_clean>=0.1.0
+playwright>=1.40.0
+urllib3>=2.0.0
+
+# v2.0.0 Phase A: headless rendering across all agents
+trafilatura>=1.6.0
+htmldate>=1.8.0
+courlan>=1.0.0
+
+# Report generation (for seo-google PDF/Excel reports)
+matplotlib>=3.8.0
+numpy>=1.26.0
+openpyxl>=3.1.2
+pillow>=10.0.0
+
+# Google API dependencies (for seo-google skill)
+google-api-python-client>=2.100.0
+google-auth>=2.20.0
+google-auth-httplib2>=0.2.0
+PySocks>=1.7.1

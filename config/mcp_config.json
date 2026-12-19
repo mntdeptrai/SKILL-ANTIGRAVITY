@@ -1,0 +1,52 @@
+﻿{
+    "mcpServers":  {
+                       "chrome-devtools":  {
+                                               "args":  [
+                                                            "-y",
+                                                            "chrome-devtools-mcp@latest"
+                                                        ],
+                                               "command":  "npx",
+                                               "disabled":  false
+                                           },
+                       "artemis":  {
+                                       "command":  "C:\\Users\\MNT\\artemis\\.venv\\Scripts\\python.exe",
+                                       "args":  [
+                                                    "-m",
+                                                    "mcp_server"
+                                                ],
+                                       "env":  {
+                                                   "PYTHONUNBUFFERED":  "1",
+                                                   "PYTHONPATH":  "C:\\Users\\MNT\\artemis",
+                                                   "ARTEMIS_DESKTOP_NOTIFY":  "true"
+                                               },
+                                       "cwd":  "C:\\Users\\MNT\\artemis",
+                                       "disabledTools":  [
+
+                                                         ]
+                                   },
+                       "graphify":  {
+                                        "command":  "uv",
+                                        "args":  [
+                                                     "run",
+                                                     "--with",
+                                                     "graphifyy",
+                                                     "--with",
+                                                     "mcp",
+                                                     "-m",
+                                                     "graphify.serve",
+                                                     "/graphify-out/graph.json"
+                                                 ]
+                                    },
+                       "figma":  {
+                                     "url":  "https://mcp.figma.com/mcp",
+                                     "serverUrl":  "https://mcp.figma.com/mcp"
+                                },
+                                "rea": {
+                                  "command": "C:\\Users\\MNT\\AppData\\Local\\Programs\\nodejs-24\\node-v24.22.3-win-x64\\node.exe",
+                                  "args": [
+                                    "C:\\Users\\MNT\\AppData\\Roaming\\npm\\node_modules\\rea-agents\\scripts\\rea.mjs",
+                                    "mcp"
+                                  ]
+                                }
+                   }
+}

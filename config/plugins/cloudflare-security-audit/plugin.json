@@ -1,0 +1,13 @@
+{
+  "name": "cloudflare-security-audit",
+  "displayName": "Cloudflare Security Audit",
+  "version": "1.0.0",
+  "description": "Security guidance, vulnerability review, and penetration testing workflow by Cloudflare.",
+  "author": {
+    "name": "Cloudflare",
+    "email": "security-ai-research@cloudflare.com"
+  },
+  "homepage": "https://github.com/cloudflare/security-audit-skill",
+  "repository": "https://github.com/cloudflare/security-audit-skill",
+  "license": "MIT"
+}

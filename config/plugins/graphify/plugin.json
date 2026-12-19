@@ -1,0 +1,12 @@
+{
+  "name": "graphify",
+  "version": "0.9.67",
+  "description": "Turn any folder of files into a navigable knowledge graph with community detection, an honest audit trail, and interactive visual outputs.",
+  "author": {
+    "name": "Safi Shamsi",
+    "url": "https://github.com/safishamsi"
+  },
+  "homepage": "https://github.com/safishamsi/graphify",
+  "repository": "https://github.com/safishamsi/graphify",
+  "license": "MIT"
+}

@@ -1,0 +1,186 @@
+{
+  "plugins": {
+    "agy-fast": {
+      "enabled": true
+    },
+    "android-cli-plugin": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/android-cli-plugin",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.16625370"
+      }
+    },
+    "archify": {
+      "enabled": true
+    },
+    "baoyu-design": {
+      "enabled": true
+    },
+    "chemistry": {
+      "installProvenance": {
+        "installedAt": "2026-11-30T06:50:49.949931400Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/chemistry",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.3"
+      }
+    },
+    "chrome-devtools-plugin": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/chrome-devtools-plugin",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.14.0"
+      }
+    },
+    "data-agent-kit-plugin": {
+      "disabledForReview": true,
+      "enabled": false,
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/data-agent-kit-plugin",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.4.0"
+      }
+    },
+    "firebase": {
+      "enabled": true
+    },
+    "flutter": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/flutter",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.9"
+      }
+    },
+    "gemini-api": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/gemini-api",
+        "marketplace": "antigravity-plugins-official",
+        "version": "2.13.0"
+      }
+    },
+    "genomics": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/genomics",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.1.0"
+      }
+    },
+    "google-antigravity-sdk": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/google-antigravity-sdk",
+        "marketplace": "antigravity-plugins-official",
+        "version": "0.0.9"
+      }
+    },
+    "google_maps_platform": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/google_maps_platform",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.0"
+      }
+    },
+    "graphify": {
+      "enabled": true
+    },
+    "invideo": {
+      "installProvenance": {
+        "installedAt": "2026-12-04T01:37:24.998429800Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-partners/plugin/invideo",
+        "marketplace": "antigravity-plugins-partners",
+        "version": "0.1.5-agy.e79acd56"
+      }
+    },
+    "modern-web-guidance-plugin": {
+      "installProvenance": {
+        "installedAt": "2026-12-01T01:58:39.055446900Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/modern-web-guidance-plugin",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.5"
+      }
+    },
+    "ponytail": {
+      "enabled": true
+    },
+    "science-overview": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/science-overview",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.2"
+      }
+    },
+    "scientific-literature": {
+      "installProvenance": {
+        "installedAt": "2026-12-01T01:58:37.720697900Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/scientific-literature",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.1.0"
+      }
+    },
+    "structural-biology": {
+      "installProvenance": {
+        "installedAt": "2026-12-01T01:58:40.154510700Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/structural-biology",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.3.0"
+      }
+    },
+    "superpowers": {
+      "enabled": true
+    }
+  },
+  "sidecars": {
+    "android-cli-plugin/compose-preview": {
+      "projectId": "7fb23c24-6398-4a39-9a36-3e2401c133e4",
+      "schemaVersion": 1
+    },
+    "android-cli-plugin/device-hub": {
+      "projectId": "3f286e8c-0bd6-40ec-bcd3-7a811ad68a26",
+      "schemaVersion": 1
+    },
+    "science/biomolecular_structure_viewer": {
+      "projectId": "6ecc907e-a26f-4943-a42f-99fd64eb539d",
+      "resolvedPermissions": null,
+      "schemaVersion": 1
+    },
+    "scientific-literature/citations_viewer": {
+      "projectId": "667cbb3c-3c21-4723-a083-3c090ce1ba5f",
+      "schemaVersion": 1
+    },
+    "scientific-literature/curated_dataset_viewer": {
+      "projectId": "c57f3f2e-cb64-4946-b0a3-a7d3f305f4f6",
+      "schemaVersion": 1
+    },
+    "structural-biology/biomolecular_structure_viewer": {
+      "projectId": "58bbc35b-7df1-4796-9a60-ed14dd31a617",
+      "schemaVersion": 1
+    },
+    "swarm/swarm_board": {
+      "projectId": "e5d28095-dec1-49cd-804d-996798ac9a74",
+      "resolvedPermissions": {},
+      "schemaVersion": 1
+    }
+  },
+  "userSettings": {
+    "artifactReviewMode": "ARTIFACT_REVIEW_MODE_TURBO",
+    "autoExecutionPolicy": "CASCADE_COMMANDS_AUTO_EXECUTION_EAGER",
+    "browserJsExecutionPolicy": "BROWSER_JS_EXECUTION_POLICY_TURBO",
+    "enableTerminalSandbox": true,
+    "nonWorkspaceFileAccessPolicy": "AGENT_SETTING_POLICY_ALLOW",
+    "orchestratorExecutorModel": "MODEL_PLACEHOLDER_M526",
+    "orchestratorModel": "MODEL_PLACEHOLDER_M533",
+    "permissionGrantsV2Migrated": true,
+    "queuedMessageDeliveryStrategy": "MESSAGE_DELIVERY_STRATEGY_WHEN_IDLE",
+    "remoteControlHostname": "desktop-7egtcuh-spectral-plume",
+    "sandboxEnabledAtV2Migration": true,
+    "themeMode": "THEME_MODE_LIGHT"
+  }
+}
